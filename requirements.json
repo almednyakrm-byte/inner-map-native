@@ -1,0 +1,43 @@
+{
+  "project_type": "dashboard",
+  "modules": [
+    "maps",
+    "locations",
+    "directions",
+    "settings"
+  ],
+  "pages": [
+    "home",
+    "maps",
+    "locations",
+    "directions",
+    "settings",
+    "login",
+    "register"
+  ],
+  "permissions": {
+    "guest": [
+      "home",
+      "maps",
+      "locations",
+      "login",
+      "register"
+    ],
+    "user": [
+      "home",
+      "maps",
+      "locations",
+      "directions",
+      "settings",
+      "profile"
+    ],
+    "admin": [
+      "admin_dashboard",
+      "maps_manage",
+      "locations_manage",
+      "directions_manage",
+      "settings_manage",
+      "users_manage"
+    ]
+  }
+}
